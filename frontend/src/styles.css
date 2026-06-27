@@ -1,0 +1,6 @@
+/* AI 漫剧生产系统 — 样式入口 */
+/* 模块化 CSS，按层级加载：变量 → 基础 → 布局 → 组件 */
+@import "./styles/variables.css";
+@import "./styles/base.css";
+@import "./styles/layout.css";
+@import "./styles/components.css";

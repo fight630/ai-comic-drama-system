@@ -1,0 +1,25 @@
+/* ── Design Tokens ─────────────────────────────────── */
+:root {
+  color-scheme: light;
+  --bg: #eef5ff;
+  --panel: rgba(255, 255, 255, 0.84);
+  --panel-strong: #ffffff;
+  --line: rgba(51, 65, 85, 0.12);
+  --text: #172033;
+  --muted: #64748b;
+  --accent: #2563eb;
+  --accent-soft: #dbeafe;
+  --accent-dark: #1d4ed8;
+  --coral: #f9735b;
+  --coral-soft: #ffe4dd;
+  --mint: #10b981;
+  --mint-soft: #d1fae5;
+  --violet: #8b5cf6;
+  --violet-soft: #ede9fe;
+  --amber: #f59e0b;
+  --amber-soft: #fef3c7;
+  --shadow: 0 20px 60px rgba(37, 99, 235, 0.1);
+  --scroll-track: rgba(59, 130, 246, 0.12);
+  --scroll-thumb: rgba(37, 99, 235, 0.5);
+  --scroll-thumb-hover: rgba(29, 78, 216, 0.72);
+}
